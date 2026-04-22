@@ -1,0 +1,19 @@
+# Node.js
+
+# Logs
+logs/
+
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+
+# Environment variables
+.env
+
+# macOS system files
+.DS_Store
+
+# Test coverage
+coverage/
